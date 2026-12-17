@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0efcfce065c5e8ca69004b0da6aea3c7",
+    "content-hash": "8d18bd1b5bb6ce3c721ebce23b27a398",
     "packages": [
         {
             "name": "cakephp/cakephp",
@@ -7231,29 +7231,25 @@
         },
         {
             "name": "systemsdk/phpcpd",
-            "version": "v8.3.0",
+            "version": "v9.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/systemsdk/phpcpd.git",
-                "reference": "9dce0f093246d85b6d730eb7d2ae5daf613c9ec4"
+                "reference": "d4acd108f6c00296b966efae6366b8562726d024"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/systemsdk/phpcpd/zipball/9dce0f093246d85b6d730eb7d2ae5daf613c9ec4",
-                "reference": "9dce0f093246d85b6d730eb7d2ae5daf613c9ec4",
+                "url": "https://api.github.com/repos/systemsdk/phpcpd/zipball/d4acd108f6c00296b966efae6366b8562726d024",
+                "reference": "d4acd108f6c00296b966efae6366b8562726d024",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "ext-mbstring": "*",
-                "php": ">=8.3",
-                "phpunit/php-file-iterator": "^6.0",
-                "phpunit/php-timer": "^8.0",
-                "sebastian/cli-parser": "^4.0",
-                "sebastian/version": "^6.0"
+                "php": ">=8.4"
             },
             "require-dev": {
-                "bamarni/composer-bin-plugin": "^1.8",
+                "bamarni/composer-bin-plugin": "^1.9",
                 "roave/security-advisories": "dev-latest"
             },
             "bin": [
@@ -7280,19 +7276,19 @@
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
-                "BSD-3-Clause"
+                "(BSD-3-Clause AND Apache-2.0)"
             ],
             "authors": [
                 {
-                    "name": "Sebastian Bergmann",
-                    "email": "sebastian@phpunit.de",
-                    "role": "lead"
+                    "name": "Dmitry Kravtsov",
+                    "email": "dmitry.kravtsov@systemsdk.com",
+                    "homepage": "https://github.com/systemsdk",
+                    "role": "Project Lead"
                 },
                 {
-                    "name": "Dmitry Kravtsov",
-                    "email": "dmytro.kravtsov@systemsdk.com",
-                    "homepage": "https://github.com/systemsdk",
-                    "role": "Developer"
+                    "name": "Sebastian Bergmann",
+                    "email": "sebastian@phpunit.de",
+                    "role": "Original Author"
                 }
             ],
             "description": "Copy/Paste Detector for PHP code",
@@ -7305,15 +7301,23 @@
             ],
             "support": {
                 "issues": "https://github.com/systemsdk/phpcpd/issues",
-                "source": "https://github.com/systemsdk/phpcpd/tree/v8.3.0"
+                "source": "https://github.com/systemsdk/phpcpd/tree/v9.3.0"
             },
             "funding": [
                 {
+                    "url": "https://github.com/sponsors/systemsdk",
+                    "type": "github"
+                },
+                {
+                    "url": "https://opencollective.com/systemsdk-engineering",
+                    "type": "open_collective"
+                },
+                {
                     "url": "https://secure.wayforpay.com/button/b0b1af16db515",
-                    "type": "other"
+                    "type": "wayforpay"
                 }
             ],
-            "time": "2026-02-16T20:55:22+00:00"
+            "time": "2026-12-13T20:58:22+00:00"
         },
         {
             "name": "theseer/tokenizer",
